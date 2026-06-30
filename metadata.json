@@ -1,0 +1,10 @@
+{
+  "name": "Smart Home IoT",
+  "description": "Smart Home IoT Control Panel with Voice Assistant",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
